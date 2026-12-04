@@ -4,6 +4,6 @@
 <div align="center"> ˚̣̣̣ ꒷︶†︶꒷˚̣̣̣︶ ͡𑁬♱໒ ͡ ︶˚̣̣̣꒷︶†︶꒷ ˚̣̣̣
 <div align="center"> 2011X & LORD X KIN .
 <div align="center">  . . .
-<div align="center"> C*H ARE FINE.
+<div align="center"> C*H ARE FINE .
 <div align="center"> BASIC DNI , etc .
 <div align="center"> ˚̣̣̣ ꒷︶†︶꒷˚̣̣̣︶ ͡𑁬♱໒ ͡ ︶˚̣̣̣꒷︶†︶꒷ ˚̣̣̣
